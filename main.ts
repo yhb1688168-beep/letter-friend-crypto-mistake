@@ -1,3 +1,4 @@
+// Write the Letter a Friend Needs After Their First Crypto Mistake
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
